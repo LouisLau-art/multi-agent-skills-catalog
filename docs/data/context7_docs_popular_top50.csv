@@ -1,51 +1,51 @@
 rank,title,source,marketShare,tokens,snippets,updateUtc,updateAgo,trustScore,verified,benchmarkScore,type,popularityRank,docsRepoUrl,docsSiteUrl,libraryId
-1,Vercel,/websites/vercel,16.797883766661865,4535410,12604,2026-11-19T14:50:36.769000Z,9d,10,True,72,website,20,https://vercel.com/docs,https://vercel.com/docs,/websites/vercel
-2,Next.js,/vercel/next.js,8.081765020427484,973073,3320,2026-11-29T04:20:36.044000Z,6h,9.7,True,93.9,repo,1,https://github.com/vercel/next.js,,/vercel/next.js
-3,Better Auth,/better-auth/better-auth,3.193486357904269,950679,3016,2026-11-28T19:36:25.182000Z,15h,8.5,True,79.5,repo,16,https://github.com/better-auth/better-auth,,/better-auth/better-auth
-4,React,/reactjs/react.dev,2.368818087175713,754801,2231,2026-11-28T19:08:52.043000Z,15h,9.7,True,81.6,repo,6,https://github.com/reactjs/react.dev,,/reactjs/react.dev
-5,Supabase,/supabase/supabase,2.1695419020658835,2892747,7076,2026-11-28T23:13:23.273000Z,11h,10,True,80.1,repo,10,https://github.com/supabase/supabase,,/supabase/supabase
-6,Claude Code,/websites/code_claude,1.9378853882286318,2697679,3362,2026-11-21T02:23:43.578000Z,8d,9.9,True,81.5,website,2,https://code.claude.com/docs/en/cli-reference,https://code.claude.com/docs,/websites/code_claude
-7,Playwright,/microsoft/playwright,1.8574967479957505,1295946,5594,2026-11-28T12:52:59.928000Z,21h,10,True,96.6,repo,5,https://github.com/microsoft/playwright,,/microsoft/playwright
-8,OpenCode,/anomalyco/opencode,1.703944665187268,2408920,7591,2026-11-28T22:17:18.408000Z,12h,9.9,True,83.8,repo,7,https://github.com/anomalyco/opencode,,/anomalyco/opencode
-9,Expo,/expo/expo,1.5703428212139257,2515800,8889,2026-11-28T22:10:19.173000Z,12h,10,True,85.1,repo,14,https://github.com/expo/expo,,/expo/expo
-10,Vercel AI SDK,/vercel/ai,1.5108247565343462,1744923,6660,2026-11-14T17:10:03.526000Z,14d,9.7,True,83.8,repo,125,https://github.com/vercel/ai,,/vercel/ai
-11,Tailwind CSS,/tailwindlabs/tailwindcss.com,1.43219030026307,282371,1166,2026-11-29T10:00:04.776000Z,39m,10,True,85.4,repo,25,https://github.com/tailwindlabs/tailwindcss.com,,/tailwindlabs/tailwindcss.com
-12,Vitest,/vitest-dev/vitest,1.424035895172273,960192,3689,2026-11-29T02:29:27.486000Z,8h,9.2,True,86.8,repo,13,https://github.com/vitest-dev/vitest,,/vitest-dev/vitest
-13,Claude Code,/anthropics/claude-code,1.3890874943493543,43167,23,2026-11-28T21:00:27.742000Z,13h,9.5,True,83,repo,73,https://github.com/anthropics/claude-code,,/anthropics/claude-code
-14,Codex CLI,/openai/codex,1.340591293499327,488744,2042,2026-11-28T14:23:53.987000Z,20h,9.4,True,52.8,repo,3,https://github.com/openai/codex,,/openai/codex
-15,Shadcn UI,/shadcn-ui/ui,1.3152210475818076,419664,2369,2026-11-28T08:39:25.299000Z,1d,10,True,84.6,repo,53,https://github.com/shadcn-ui/ui,,/shadcn-ui/ui
-16,TanStack Query,/tanstack/query,1.2179425653115288,246149,1298,2026-07-27T01:43:38.970000Z,4mo,9.5,True,92.1,repo,15489,https://github.com/tanstack/query,,/tanstack/query
-17,Stripe,/websites/stripe,1.177944509772335,6571769,10925,2026-11-27T12:18:50.941000Z,1d,10,True,79,website,8,https://docs.stripe.com/,https://docs.stripe.com,/websites/stripe
-18,n8n,/n8n-io/n8n-docs,1.1099549119279897,1396363,1892,2026-11-29T10:38:49.129000Z,1m,9.8,True,82.5,repo,39,https://github.com/n8n-io/n8n-docs,,/n8n-io/n8n-docs
-19,Drizzle ORM,/drizzle-team/drizzle-orm-docs,1.077867316807309,702188,3995,2026-11-28T22:20:40.845000Z,12h,7.6,True,81.8,repo,51,https://github.com/drizzle-team/drizzle-orm-docs,,/drizzle-team/drizzle-orm-docs
-20,Vite,/vitejs/vite,1.0777630859018785,425623,1286,2026-11-28T17:25:42.084000Z,17h,9.3,True,84.6,repo,26,https://github.com/vitejs/vite,,/vitejs/vite
-21,Astro,/withastro/docs,1.0466667932222058,698782,2677,2026-11-28T21:07:11.104000Z,13h,9.8,True,85.5,repo,32,https://github.com/withastro/docs,,/withastro/docs
-22,Docker,/docker/docs,1.0178990633234242,2264994,7109,2026-11-28T11:09:12.003000Z,23h,10,True,90.4,repo,15,https://github.com/docker/docs,,/docker/docs
-23,Cloudflare,/cloudflare/cloudflare-docs,0.9701080843441808,8554765,17955,2026-11-28T13:40:03.686000Z,20h,9.5,True,74.3,repo,9,https://github.com/cloudflare/cloudflare-docs,,/cloudflare/cloudflare-docs
-24,Python,/python/cpython,0.9494969772150353,5658228,14404,2026-11-29T09:49:16.557000Z,50m,9.7,True,73.4,repo,19,https://github.com/python/cpython,,/python/cpython
-25,MongoDB,/mongodb/docs,0.9283935453836443,2996110,7956,2026-11-26T07:54:58.319000Z,3d,9.7,True,77.8,repo,116,https://github.com/mongodb/docs,,/mongodb/docs
-26,OpenClaw,/openclaw/openclaw,0.9204320783518353,7811530,10034,2026-11-14T12:35:59.548000Z,14d,8.8,True,81.7,repo,113,https://github.com/openclaw/openclaw,,/openclaw/openclaw
-27,OpenAI API,/websites/developers_openai_api,0.8955408510635279,3168220,4408,2026-11-21T03:26:53.318000Z,8d,9.4,True,81.9,website,24,https://developers.openai.com/api/docs/mcp,https://developers.openai.com/api,/websites/developers_openai_api
-28,GitHub Actions,/websites/github_en_actions,0.8941459310738321,586416,1147,2026-11-20T14:08:08.378000Z,8d,10,True,93.1,website,22,https://docs.github.com/en/actions,https://docs.github.com/en/actions,/websites/github_en_actions
-29,SwiftUI,/websites/developer_apple_swiftui,0.8323835754092415,2809331,12015,2026-11-14T19:37:10.412000Z,14d,10,True,91.3,website,47,https://developer.apple.com/documentation/swiftui,https://developer.apple.com/documentation/swiftui,/websites/developer_apple_swiftui
-30,Spring Boot,/spring-projects/spring-boot,0.815500386408361,1339339,5738,2026-11-28T14:02:09.855000Z,20h,9.7,True,88.3,repo,38,https://github.com/spring-projects/spring-boot,,/spring-projects/spring-boot
-31,FastAPI,/websites/fastapi_tiangolo,0.813912528359677,542789,1536,2026-11-21T18:17:38.044000Z,7d,9,True,96.2,website,33,https://fastapi.tiangolo.com/learn/,https://fastapi.tiangolo.com/,/websites/fastapi_tiangolo
-32,Laravel,/laravel/docs,0.8078959656696219,1105108,6531,2026-11-29T08:22:29.164000Z,2h,9.7,True,80.2,repo,17,https://github.com/laravel/docs,,/laravel/docs
-33,Zod,/colinhacks/zod,0.8030325959758177,393907,1553,2026-11-28T10:42:24.236000Z,23h,9.6,True,91.7,repo,31,https://github.com/colinhacks/zod,,/colinhacks/zod
-34,Gemini API,/websites/ai_google_dev_gemini-api,0.7722534313701139,1166457,3230,2026-10-23T10:40:04.506000Z,1mo,9,True,88.3,website,40,https://ai.google.dev/gemini-api/docs,https://ai.google.dev/gemini-api/docs,/websites/ai_google_dev_gemini-api
-35,Payload,/payloadcms/payload,0.7489101439113893,1798939,5014,2026-11-29T10:21:50.732000Z,17m,9.2,True,83,repo,93,https://github.com/payloadcms/payload,,/payloadcms/payload
-36,Clerk,/clerk/clerk-docs,0.715618349181162,1878138,5395,2026-11-28T20:08:44.736000Z,14h,9.9,True,86.5,repo,79,https://github.com/clerk/clerk-docs,,/clerk/clerk-docs
-37,Model Context Protocol Typescript SDK,/modelcontextprotocol/typescript-sdk,0.7004294668132346,338808,925,2026-11-28T13:08:34.291000Z,21h,9,True,82.2,repo,62,https://github.com/modelcontextprotocol/typescript-sdk,,/modelcontextprotocol/typescript-sdk
-38,AI SDK,/websites/ai-sdk_dev,0.6937675595810467,1749880,5119,2026-11-13T21:23:18.437000Z,15d,9.6,True,88.6,website,170,https://ai-sdk.dev/docs/introduction,https://ai-sdk.dev/,/websites/ai-sdk_dev
-39,MDN Web Docs,/mdn/content,0.6866066746100965,14956154,46055,2026-11-29T07:38:32.961000Z,3h,10,True,83.7,repo,18,https://github.com/mdn/content,,/mdn/content
-40,LangGraph,/langchain-ai/langgraph,0.6849811160211506,145281,594,2026-11-16T20:24:27.961000Z,12d,9.2,True,78.9,repo,546,https://github.com/langchain-ai/langgraph,,/langchain-ai/langgraph
-41,Tailwind CSS,/websites/tailwindcss,0.6840918268067341,251592,1432,2026-11-25T07:42:44.220000Z,4d,9.9,True,73,website,650,https://tailwindcss.com/docs/installation/using-vite,https://tailwindcss.com/docs,/websites/tailwindcss
-42,LangGraph,/websites/langchain_oss_python_langgraph,0.6698609816972304,198953,541,2026-11-23T17:09:29.756000Z,5d,10,True,93.6,website,110,https://docs.langchain.com/oss/python/langgraph/overview,https://docs.langchain.com/oss/python/langgraph/,/websites/langchain_oss_python_langgraph
-43,Prisma,/prisma/web,0.6691801542936746,2649152,5805,2026-11-28T14:45:18.189000Z,19h,10,True,82.6,repo,36,https://github.com/prisma/web,,/prisma/web
-44,Bun,/oven-sh/bun,0.6689960869500422,3961091,21597,2026-11-28T11:56:56.253000Z,22h,9.7,True,90.7,repo,56,https://github.com/oven-sh/bun,,/oven-sh/bun
-45,NestJS,/nestjs/docs.nestjs.com,0.6501236400306287,1233716,3719,2026-11-28T06:26:25.658000Z,1d,9.8,True,91.3,repo,81,https://github.com/nestjs/docs.nestjs.com,,/nestjs/docs.nestjs.com
-46,Expo,/websites/expo_dev,0.6312689345419269,2729106,8096,2026-11-20T09:30:37.269000Z,9d,10,True,75,website,37,https://docs.expo.dev/,https://docs.expo.dev/,/websites/expo_dev
-47,Three.js,/mrdoob/three.js,0.6212428085110611,3849233,17089,2026-11-28T15:06:38.548000Z,19h,9.1,True,89.6,repo,28,https://github.com/mrdoob/three.js,,/mrdoob/three.js
-48,TanStack Router,/tanstack/router,0.6196571681412161,880170,3168,2026-11-28T11:57:33.351000Z,22h,8,True,94.7,repo,88,https://github.com/tanstack/router,,/tanstack/router
-49,FastAPI,/fastapi/fastapi,0.6175348494923467,131845,568,2026-07-21T12:25:01.263000Z,4mo,9.9,True,83,repo,480,https://github.com/fastapi/fastapi,,/fastapi/fastapi
-50,Uv,/astral-sh/uv,0.6052710855129864,222934,4241,2026-11-28T14:49:48.253000Z,19h,10,True,87.7,repo,46,https://github.com/astral-sh/uv,,/astral-sh/uv
+1,Vercel,/websites/vercel,16.812858302374806,4535410,12604,2026-11-19T14:50:36.769000Z,10d,10,True,72,website,21,https://vercel.com/docs,https://vercel.com/docs,/websites/vercel
+2,Next.js,/vercel/next.js,8.070880581372569,975008,3333,2026-11-30T04:28:13.632000Z,7h,9.7,True,93.9,repo,1,https://github.com/vercel/next.js,,/vercel/next.js
+3,Better Auth,/better-auth/better-auth,3.1889549717735424,950653,3016,2026-11-29T19:56:07.061000Z,15h,8.5,True,79.5,repo,12,https://github.com/better-auth/better-auth,,/better-auth/better-auth
+4,React,/reactjs/react.dev,2.367943258535443,754801,2231,2026-11-29T19:13:19.472000Z,16h,9.7,True,81.6,repo,7,https://github.com/reactjs/react.dev,,/reactjs/react.dev
+5,Supabase,/supabase/supabase,2.168743973162658,2893835,7077,2026-11-30T00:13:00.739000Z,11h,10,True,80.1,repo,10,https://github.com/supabase/supabase,,/supabase/supabase
+6,Claude Code,/websites/code_claude,1.9488297661000151,2697679,3362,2026-11-21T02:23:43.578000Z,9d,9.9,True,81.5,website,2,https://code.claude.com/docs/en/cli-reference,https://code.claude.com/docs,/websites/code_claude
+7,Playwright,/microsoft/playwright,1.8589420392069578,1295946,5594,2026-11-29T12:54:59.542000Z,22h,10,True,96.6,repo,5,https://github.com/microsoft/playwright,,/microsoft/playwright
+8,OpenCode,/anomalyco/opencode,1.7062087329246147,2419077,7634,2026-11-29T22:31:51.228000Z,13h,9.9,True,83.8,repo,6,https://github.com/anomalyco/opencode,,/anomalyco/opencode
+9,Expo,/expo/expo,1.5687717492860427,2508758,8894,2026-11-30T01:36:09.684000Z,10h,10,True,85.1,repo,16,https://github.com/expo/expo,,/expo/expo
+10,Vercel AI SDK,/vercel/ai,1.506936492117917,2636663,6983,2026-11-29T19:07:22.934000Z,16h,9.7,True,83.8,repo,120,https://github.com/vercel/ai,,/vercel/ai
+11,Tailwind CSS,/tailwindlabs/tailwindcss.com,1.430868293024572,282371,1166,2026-11-30T10:45:22.782000Z,1h,10,True,85.4,repo,25,https://github.com/tailwindlabs/tailwindcss.com,,/tailwindlabs/tailwindcss.com
+12,Vitest,/vitest-dev/vitest,1.4241409177094984,960192,3689,2026-11-30T03:30:22.882000Z,8h,9.2,True,86.8,repo,13,https://github.com/vitest-dev/vitest,,/vitest-dev/vitest
+13,Claude Code,/anthropics/claude-code,1.3857420409932604,43167,23,2026-11-30T05:57:30.306000Z,5h,9.5,True,83,repo,81,https://github.com/anthropics/claude-code,,/anthropics/claude-code
+14,Codex CLI,/openai/codex,1.3452252459228193,490164,2048,2026-11-29T14:41:16.922000Z,21h,9.4,True,52.8,repo,3,https://github.com/openai/codex,,/openai/codex
+15,Shadcn UI,/shadcn-ui/ui,1.3125854269442634,419664,2369,2026-11-30T11:20:28.509000Z,33m,10,True,84.6,repo,56,https://github.com/shadcn-ui/ui,,/shadcn-ui/ui
+16,TanStack Query,/tanstack/query,1.216956328479321,246149,1298,2026-07-27T01:43:38.970000Z,4mo,9.5,True,92.1,repo,25599,https://github.com/tanstack/query,,/tanstack/query
+17,Stripe,/websites/stripe,1.1835692689958373,6571769,10925,2026-11-27T12:18:50.941000Z,2d,10,True,79,website,9,https://docs.stripe.com/,https://docs.stripe.com,/websites/stripe
+18,n8n,/n8n-io/n8n-docs,1.108785527693507,1396363,1892,2026-11-29T10:38:49.129000Z,1d,9.8,True,82.5,repo,38,https://github.com/n8n-io/n8n-docs,,/n8n-io/n8n-docs
+19,Vite,/vitejs/vite,1.0774942788569803,425623,1286,2026-11-29T17:48:00.804000Z,18h,9.3,True,84.6,repo,29,https://github.com/vitejs/vite,,/vitejs/vite
+20,Drizzle ORM,/drizzle-team/drizzle-orm-docs,1.0765812305477047,702188,3995,2026-11-29T23:55:20.059000Z,11h,7.6,True,81.8,repo,44,https://github.com/drizzle-team/drizzle-orm-docs,,/drizzle-team/drizzle-orm-docs
+21,Astro,/withastro/docs,1.0472354599488596,698782,2677,2026-11-29T22:09:50.464000Z,13h,9.8,True,85.5,repo,30,https://github.com/withastro/docs,,/withastro/docs
+22,Docker,/docker/docs,1.0180776048616087,2264994,7109,2026-11-29T12:32:53.300000Z,23h,10,True,90.4,repo,17,https://github.com/docker/docs,,/docker/docs
+23,Cloudflare,/cloudflare/cloudflare-docs,0.9733935069752249,8554985,17958,2026-11-29T13:50:33.980000Z,22h,9.5,True,74.3,repo,8,https://github.com/cloudflare/cloudflare-docs,,/cloudflare/cloudflare-docs
+24,Python,/python/cpython,0.9519291340097142,5660874,14370,2026-11-30T10:26:01.923000Z,1h,9.7,True,73.4,repo,19,https://github.com/python/cpython,,/python/cpython
+25,MongoDB,/mongodb/docs,0.9262974582282609,2996110,7956,2026-11-26T07:54:58.319000Z,4d,9.7,True,77.8,repo,139,https://github.com/mongodb/docs,,/mongodb/docs
+26,OpenClaw,/openclaw/openclaw,0.91839395288768,8670286,10228,2026-11-29T13:25:40.712000Z,22h,8.8,True,81.7,repo,111,https://github.com/openclaw/openclaw,,/openclaw/openclaw
+27,OpenAI API,/websites/developers_openai_api,0.8961270701491257,3168220,4408,2026-11-21T03:26:53.318000Z,9d,9.4,True,81.9,website,26,https://developers.openai.com/api/docs/mcp,https://developers.openai.com/api,/websites/developers_openai_api
+28,GitHub Actions,/websites/github_en_actions,0.8942368611795602,586416,1147,2026-11-20T14:08:08.378000Z,9d,10,True,93.1,website,23,https://docs.github.com/en/actions,https://docs.github.com/en/actions,/websites/github_en_actions
+29,SwiftUI,/websites/developer_apple_swiftui,0.8318798621204202,2809331,12015,2026-11-14T19:37:10.412000Z,15d,10,True,91.3,website,45,https://developer.apple.com/documentation/swiftui,https://developer.apple.com/documentation/swiftui,/websites/developer_apple_swiftui
+30,Spring Boot,/spring-projects/spring-boot,0.8140389423725911,1339339,5738,2026-11-30T01:12:06.302000Z,10h,9.7,True,88.3,repo,43,https://github.com/spring-projects/spring-boot,,/spring-projects/spring-boot
+31,FastAPI,/websites/fastapi_tiangolo,0.8138598699438955,542789,1536,2026-11-21T18:17:38.044000Z,8d,9,True,96.2,website,35,https://fastapi.tiangolo.com/learn/,https://fastapi.tiangolo.com/,/websites/fastapi_tiangolo
+32,Laravel,/laravel/docs,0.8084744324586772,1105108,6531,2026-11-30T08:24:07.386000Z,3h,9.7,True,80.2,repo,20,https://github.com/laravel/docs,,/laravel/docs
+33,Zod,/colinhacks/zod,0.802814859403604,393907,1553,2026-11-29T11:11:45.092000Z,1d,9.6,True,91.7,repo,34,https://github.com/colinhacks/zod,,/colinhacks/zod
+34,Gemini API,/websites/ai_google_dev_gemini-api,0.7724233942520049,1166457,3230,2026-10-23T10:40:04.506000Z,1mo,9,True,88.3,website,37,https://ai.google.dev/gemini-api/docs,https://ai.google.dev/gemini-api/docs,/websites/ai_google_dev_gemini-api
+35,Payload,/payloadcms/payload,0.747662762136059,1800487,5018,2026-11-30T10:47:37.602000Z,1h,9.2,True,83,repo,96,https://github.com/payloadcms/payload,,/payloadcms/payload
+36,Clerk,/clerk/clerk-docs,0.7149168261627206,1878138,5395,2026-11-29T21:51:07.611000Z,14h,9.9,True,86.5,repo,76,https://github.com/clerk/clerk-docs,,/clerk/clerk-docs
+37,Model Context Protocol Typescript SDK,/modelcontextprotocol/typescript-sdk,0.7001068730783705,338808,925,2026-11-29T13:22:37.801000Z,22h,9,True,82.2,repo,55,https://github.com/modelcontextprotocol/typescript-sdk,,/modelcontextprotocol/typescript-sdk
+38,AI SDK,/websites/ai-sdk_dev,0.6922652693180794,1749880,5119,2026-11-13T21:23:18.437000Z,16d,9.6,True,88.6,website,161,https://ai-sdk.dev/docs/introduction,https://ai-sdk.dev/,/websites/ai-sdk_dev
+39,MDN Web Docs,/mdn/content,0.6884273713401078,14956154,46055,2026-11-29T07:38:32.961000Z,1d,10,True,83.7,repo,18,https://github.com/mdn/content,,/mdn/content
+40,LangGraph,/langchain-ai/langgraph,0.6831812124105417,145281,594,2026-11-16T20:24:27.961000Z,13d,9.2,True,78.9,repo,511,https://github.com/langchain-ai/langgraph,,/langchain-ai/langgraph
+41,Tailwind CSS,/websites/tailwindcss,0.6822969041206866,251592,1432,2026-11-25T07:42:44.220000Z,5d,9.9,True,73,website,589,https://tailwindcss.com/docs/installation/using-vite,https://tailwindcss.com/docs,/websites/tailwindcss
+42,Prisma,/prisma/web,0.6692577783867715,2655135,5786,2026-11-29T16:51:28.244000Z,19h,10,True,82.6,repo,40,https://github.com/prisma/web,,/prisma/web
+43,LangGraph,/websites/langchain_oss_python_langgraph,0.6684773763209741,197458,544,2026-11-30T06:12:57.478000Z,5h,10,True,93.6,website,109,https://docs.langchain.com/oss/python/langgraph/overview,https://docs.langchain.com/oss/python/langgraph/,/websites/langchain_oss_python_langgraph
+44,Bun,/oven-sh/bun,0.6684397932186553,3969662,21591,2026-11-29T14:11:14.436000Z,21h,9.7,True,90.7,repo,60,https://github.com/oven-sh/bun,,/oven-sh/bun
+45,NestJS,/nestjs/docs.nestjs.com,0.6493785280308263,1233716,3719,2026-11-29T10:40:05.174000Z,1d,9.8,True,91.3,repo,69,https://github.com/nestjs/docs.nestjs.com,,/nestjs/docs.nestjs.com
+46,Expo,/websites/expo_dev,0.632499293548215,2729106,8096,2026-11-20T09:30:37.269000Z,10d,10,True,75,website,31,https://docs.expo.dev/,https://docs.expo.dev/,/websites/expo_dev
+47,Three.js,/mrdoob/three.js,0.6236341029424165,3878848,17100,2026-11-29T15:14:16.553000Z,20h,9.1,True,89.6,repo,24,https://github.com/mrdoob/three.js,,/mrdoob/three.js
+48,TanStack Router,/tanstack/router,0.6188743135722707,883873,3176,2026-11-29T12:18:23.554000Z,23h,8,True,94.7,repo,85,https://github.com/tanstack/router,,/tanstack/router
+49,FastAPI,/fastapi/fastapi,0.6159295669670529,131845,568,2026-07-21T12:25:01.263000Z,4mo,9.9,True,83,repo,427,https://github.com/fastapi/fastapi,,/fastapi/fastapi
+50,Uv,/astral-sh/uv,0.6049862518800947,812399,4241,2026-11-29T22:43:09.577000Z,13h,10,True,87.7,repo,53,https://github.com/astral-sh/uv,,/astral-sh/uv
