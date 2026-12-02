@@ -96,3 +96,4 @@ xlsx
 assignment-helper
 study-guide-gen
 uow-assignment
+uow-moodle
