@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-07T11:51:33.912811+00:00",
+  "generatedAtUtc": "2026-12-08T13:40:04.002346+00:00",
   "project": "multi-agent-skills-catalog",
   "siteUrl": "https://louislau-art.github.io/multi-agent-skills-catalog",
   "datasets": [
@@ -8,7 +8,7 @@
       "title": "Context7 Docs Popular Ranking (Top 50)",
       "relativePath": "docs/data/context7_docs_popular_top50.json",
       "publicUrl": "https://louislau-art.github.io/multi-agent-skills-catalog/data/context7_docs_popular_top50.json",
-      "generatedAtUtc": "2026-12-07T11:45:45.804404+00:00",
+      "generatedAtUtc": "2026-12-08T13:25:43.107600+00:00",
       "rows": 50,
       "sourceEndpoint": "https://context7.com/api/rankings",
       "notes": [
@@ -35,7 +35,7 @@
       "title": "Context7 Docs Extended Ranking (Official Top 50 + Estimated)",
       "relativePath": "docs/data/context7_docs_extended_top1000.json",
       "publicUrl": "https://louislau-art.github.io/multi-agent-skills-catalog/data/context7_docs_extended_top1000.json",
-      "generatedAtUtc": "2026-12-07T11:45:58.856448+00:00",
+      "generatedAtUtc": "2026-12-08T13:25:52.132923+00:00",
       "rows": 4048,
       "officialRows": 50,
       "estimatedRows": 3998,
@@ -95,12 +95,12 @@
       "title": "Skills.sh All-Time Ranking Snapshot (Top 2000)",
       "relativePath": "docs/data/skills_sh_all_time_top2000.json",
       "publicUrl": "https://louislau-art.github.io/multi-agent-skills-catalog/data/skills_sh_all_time_top2000.json",
-      "generatedAtUtc": "2026-12-07T11:51:25.345850+00:00",
+      "generatedAtUtc": "2026-12-08T13:39:55.709995+00:00",
       "rows": 2000,
       "sourceRows": 2000,
       "sourceUrl": "https://skills.sh/",
       "totalSkills": 9907,
-      "allTimeTotal": 1687192,
+      "allTimeTotal": 1713830,
       "notes": [
         "Primary skills dataset for the site.",
         "Starts from the prerendered skills.sh payload, then continues with the public pagination API.",
