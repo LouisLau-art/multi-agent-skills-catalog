@@ -58,10 +58,28 @@ agent-browser --session moodle state save ~/Downloads/UOW_Moodle/auth.json
 python3 -c "import json;d=json.load(open('$HOME/Downloads/UOW_Moodle/auth.json'));c=[x for x in d.get('cookies',d) if 'uowplatform' in x['domain']];print([x['name'] for x in c])"
 ```
 
-必须看到 `MoodleSession`。**只剩 `aws-waf-token` 一条就是失败了**：说明 Chrome 启动时
-用自己新生成的密钥重写 `Default/Cookies`，把读不出来的行删掉了——拷过来的登录态已经没了。
-此时不要重试同样的步骤，让用户从**正在运行**的浏览器里导出 cookie（DevTools → Application
-→ Cookies，或 cookie 导出扩展），或者请用户先在那个 Chrome 里点掉人机验证。
+**只剩 `aws-waf-token` 一条就是失败了**。先查这三件事，按顺序：
+
+1. **rsync 的目标和 `--user-data-dir` 是不是同一个绝对路径。** 用 root 跑
+   `D="$HOME/.moodle-profile"` 会把 profile 拷到 `/root/.moodle-profile`，而 Chrome 用
+   `/home/louis/.moodle-profile`（空目录）启动 → 全新 profile，只有访问页面时拿到的
+   `aws-waf-token`。别用 `$HOME`，写死绝对路径，跑完再 `du -sh` 确认大小（应该几百 MB）。
+2. **Chrome 二进制版本和源 profile 一致**（用用户日常那个 `google-chrome`/`google-chrome-canary`）。
+3. 拷贝前 `sqlite3 Default/Cookies "select name from cookies where host_key like '%uow%'"`
+   看源里有没有 `MoodleSession`。源里没有 → 用户那边本来就登出了，刷新 profile 也没用。
+
+## 登录态会过期，过期后要过 SSO
+
+Moodle 的 `MoodleSession` 只活几天。过期后 `/my/` 会 302 到 `login/index.php`。
+页面上的 **SSO Login** 指向 `login.microsoftonline.com`（SAML）。
+
+- **`login.microsoftonline.com` 在国内直连不通**，Chrome 会报 "This site can't be reached"。
+  启动 Chrome 时带 `--proxy-server=http://127.0.0.1:7897`（或用户实际的代理端口，
+  `ss -ltnp | grep 7897` 查），否则点 SSO 就卡在那儿。
+- profile 里的微软持久登录态（`ESTSAUTHPERSISTENT`）能跳过密码，但**通常仍要过 MFA**
+  （短信/电话验证码）。MFA 只有用户能完成——把窗口留在屏幕上，明确告诉用户
+  「请在打开的窗口里完成验证」，不要自己重试。
+- 用户验证成功后立刻 `state save`，此时的 cookie 才是新鲜的。
 
 ### 4. 跑爬虫
 
@@ -76,6 +94,20 @@ python3 scripts/crawl_moodle.py
 产出 `<课程>/files/`、`<课程>/notes/`、`<课程>/INDEX.md`、根目录 `README.md`。
 
 **完成标准**：每门课的 `INDEX.md` 里没有 `ERROR` 行，`files/` 里的 PDF 能 `pdfinfo` 打开。
+
+## 三个脚本
+
+| 脚本 | 用途 |
+|---|---|
+| `scripts/crawl_moodle.py` | 整课抓取，自动发现课程 |
+| `scripts/list_activities.py <course_id>` | 列出某门课的 assign / quiz / folder 活动及 id |
+| `scripts/fetch_by_id.py` | 按 id 补抓单个活动（写死 jobs 列表，改一行即可）|
+
+补抓单个活动时 `fetch_by_id.py` 的 `jobs` 这样写：
+
+```python
+jobs = [("CSCI946_Big_Data_Analytics", "folder", 4611478)]
+```
 
 ## Moodle 页面结构（改脚本时用）
 
