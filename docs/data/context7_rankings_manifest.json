@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-14T17:43:38.550471+00:00",
+  "generatedAtUtc": "2026-12-15T22:32:02.362065+00:00",
   "project": "multi-agent-skills-catalog",
   "siteUrl": "https://louislau-art.github.io/multi-agent-skills-catalog",
   "datasets": [
@@ -8,7 +8,7 @@
       "title": "Context7 Docs Popular Ranking (Top 50)",
       "relativePath": "docs/data/context7_docs_popular_top50.json",
       "publicUrl": "https://louislau-art.github.io/multi-agent-skills-catalog/data/context7_docs_popular_top50.json",
-      "generatedAtUtc": "2026-12-14T17:41:29.629534+00:00",
+      "generatedAtUtc": "2026-12-15T21:51:07.701970+00:00",
       "rows": 50,
       "sourceEndpoint": "https://context7.com/api/rankings",
       "notes": [
@@ -35,10 +35,10 @@
       "title": "Context7 Docs Extended Ranking (Official Top 50 + Estimated)",
       "relativePath": "docs/data/context7_docs_extended_top1000.json",
       "publicUrl": "https://louislau-art.github.io/multi-agent-skills-catalog/data/context7_docs_extended_top1000.json",
-      "generatedAtUtc": "2026-12-14T17:41:41.589389+00:00",
-      "rows": 4047,
+      "generatedAtUtc": "2026-12-15T21:51:16.513942+00:00",
+      "rows": 5903,
       "officialRows": 50,
-      "estimatedRows": 3997,
+      "estimatedRows": 5853,
       "notes": [
         "Rows 1-50 are official from /api/rankings.",
         "Rows >50 are estimated from /api/libraries/all and should be treated as directional."
@@ -95,12 +95,12 @@
       "title": "Skills.sh All-Time Ranking Snapshot (Top 2000)",
       "relativePath": "docs/data/skills_sh_all_time_top2000.json",
       "publicUrl": "https://louislau-art.github.io/multi-agent-skills-catalog/data/skills_sh_all_time_top2000.json",
-      "generatedAtUtc": "2026-12-14T17:43:30.434021+00:00",
+      "generatedAtUtc": "2026-12-15T22:31:54.944697+00:00",
       "rows": 2000,
       "sourceRows": 2000,
       "sourceUrl": "https://skills.sh/",
       "totalSkills": 9907,
-      "allTimeTotal": 1694520,
+      "allTimeTotal": 1726621,
       "notes": [
         "Primary skills dataset for the site.",
         "Starts from the prerendered skills.sh payload, then continues with the public pagination API.",
